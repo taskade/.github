@@ -4,7 +4,53 @@
 
 # Taskade
 
-**Taskade is an AI-native workspace. Describe what you need, and Taskade Genesis builds a live app with its own data, AI agents and automations.**
+**Taskade is an AI-native workspace for projects, AI agents and automations, where Taskade Genesis turns one prompt into a live app.**
+
+## Build with your AI agent
+
+**1. Paste one line into your agent.** It reads the setup file, adds the hosted Taskade MCP server and asks you to sign in.
+
+```text
+Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md
+```
+
+**2. Install the Taskade agent skills.** Your agent learns to build, check and fix Taskade Genesis apps, AI agents and automations.
+
+```sh
+npx skills add taskade/skills
+```
+
+**3. Add the hosted MCP server** to any MCP client and sign in with your Taskade account. No API key. It works on every Taskade plan, Free included.
+
+```text
+https://www.taskade.com/mcp
+```
+
+[Setup for each client →](https://www.taskade.com/docs/mcp) · [Agent setup file →](https://www.taskade.com/SKILL.md) · [Docs index for agents →](https://www.taskade.com/docs/llms.txt)
+
+## Repositories
+
+| Repository | What it is |
+|---|---|
+| [`mcp`](https://github.com/taskade/mcp) | The official Taskade MCP server and agent plugin, the local `@taskade/mcp-server` package for stdio clients, and an OpenAPI-to-MCP code generator |
+| [`skills`](https://github.com/taskade/skills) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations from your agent |
+| [`cli`](https://github.com/taskade/cli) | Connects your AI client to the hosted MCP server with `npx @taskade/cli plug`, and says why a connection fails with `doctor` |
+| [`docs`](https://github.com/taskade/docs) | Product guides and API docs. Fixes for typos and gaps are welcome. |
+| [`integrations`](https://github.com/taskade/integrations) | Source of the Taskade apps for Zapier, n8n, Make and Dify, plus LangChain and Mastra toolkits, on the public Taskade API |
+| [`n8n-nodes-taskade`](https://github.com/taskade/n8n-nodes-taskade) | The official Taskade node for n8n: tasks, projects, AI agent prompts and triggers on Taskade events |
+| [`taskade-action`](https://github.com/taskade/taskade-action) | A GitHub Action that creates, notes and completes Taskade tasks from any workflow |
+| [`app-kit-template`](https://github.com/taskade/app-kit-template) | A template for your own App Kit: projects, AI agents, automations and app UI as JSON files that you import into a workspace |
+| [`tasks.md`](https://github.com/taskade/tasks.md) | TASKS.md, an open Markdown format for the build ledger that a coding agent keeps |
+| [`awesome-vibe-coding`](https://github.com/taskade/awesome-vibe-coding) | A curated list of tools and resources to build software from plain-language prompts |
+| [`taskade`](https://github.com/taskade/taskade) | The product overview: public docs, comparisons and clone-ready App Kits. Not the product source. |
+
+More: two parsers for date-time strings and URIs, [`temporal-parser`](https://github.com/taskade/temporal-parser) and [`uri-parser`](https://github.com/taskade/uri-parser).
+
+## Links
+
+[taskade.com](https://www.taskade.com) · [Developer docs](https://www.taskade.com/docs) · [MCP docs](https://www.taskade.com/docs/mcp) · [REST API](https://www.taskade.com/docs/rest) · [Taskade App Factory](https://www.taskade.com/apps) · [Changelog](https://www.taskade.com/changelog) · [Pricing](https://www.taskade.com/pricing) · [llms.txt](https://www.taskade.com/llms.txt)
+
+## See Taskade Genesis at work
 
 Apps that remember. Agents that reason. Workflows that keep running.
 
@@ -14,46 +60,13 @@ Taskade EVE builds the app from your prompt. Projects hold the data, agents do t
   <a href="https://www.taskade.com/create"><img src="https://www.taskade.com/static_images/newsletter-gifs/2025-12-01-one-prompt-one-live-app.gif" alt="Taskade EVE builds an event registration app from one prompt: a sign-up form with an AI assistant, a table of attendees and an automation flow, then a grid of other apps built with Taskade Genesis" width="640"></a>
 </p>
 
-**[Build an app from a prompt](https://www.taskade.com/create)** · **[Clone a ready-made app in the Taskade App Factory](https://www.taskade.com/apps)**
+**[Build an app from a prompt →](https://www.taskade.com/create)** · **[Clone a ready-made app in the Taskade App Factory →](https://www.taskade.com/apps)**
 
 ## AI models and your own keys
 
 TSK-Auto picks a model for each request from frontier models of top AI labs. You can also bring your own key (BYOK): OpenAI, Anthropic and Google on Pro and up, and more providers, such as OpenRouter, Groq, Mistral and DeepSeek, on Business and up. Your key runs your AI agents, Taskade EVE app builds and automation AI steps, and the provider bills the model use. [Add a key](https://www.taskade.com/learn/account/byok) · [Model directory](https://www.taskade.com/models)
 
-## Connect your AI agent
-
-Paste this into your agent. It reads the skill, adds the hosted Taskade MCP server and asks you to sign in.
-
-```text
-Set up Taskade for me. Read and follow https://www.taskade.com/SKILL.md
-```
-
-Or add the hosted MCP server to any MCP client and sign in with your Taskade account:
-
-```text
-https://www.taskade.com/mcp
-```
-
-The hosted MCP server works on every plan, Free included. Setup for each client is in the [MCP docs](https://www.taskade.com/docs/mcp).
-
-## Repositories
-
-| Repository | What it is | For |
-|---|---|---|
-| [`taskade`](https://github.com/taskade/taskade) | Public docs, comparisons and clone-ready App Kits. Not the product source. | Anyone who builds on Taskade |
-| [`mcp`](https://github.com/taskade/mcp) | The agent plugin, the local MCP server and an OpenAPI-to-MCP code generator | Developers who connect an AI client |
-| [`skills`](https://github.com/taskade/skills) | Agent skills: which Taskade tools to call, and what to check before the agent reports back | Anyone who works with an AI agent |
-| [`docs`](https://github.com/taskade/docs) | Product guides and API docs. Fixes for typos and gaps are welcome. | Developers and docs readers |
-| [`integrations`](https://github.com/taskade/integrations) | Taskade triggers and actions for automation platforms, built on the public API | Integration builders |
-| [`cli`](https://github.com/taskade/cli) | Connects Claude Code, Cursor, Codex and VS Code to the hosted MCP server with sign-in (`plug`), and says why a connection fails (`doctor`). Run `npx @taskade/cli plug`. | Anyone who connects an AI client |
-| [`app-kit-template`](https://github.com/taskade/app-kit-template) | A template for your own App Kit: projects, AI agents, automations and app UI as JSON files | App Kit builders |
-| [`awesome-vibe-coding`](https://github.com/taskade/awesome-vibe-coding) | A curated guide to building software with plain language: tools, MCP servers and agent skills | Anyone who builds with AI |
-
-More: [`tasks.md`](https://github.com/taskade/tasks.md), the build ledger spec for coding agents, and two parsers for date-time strings and URIs, [`temporal-parser`](https://github.com/taskade/temporal-parser) and [`uri-parser`](https://github.com/taskade/uri-parser).
-
-## Links
-
-[taskade.com](https://www.taskade.com) · [Developer docs](https://www.taskade.com/docs) · [MCP docs](https://www.taskade.com/docs/mcp) · [App gallery](https://www.taskade.com/apps) · [Changelog](https://www.taskade.com/changelog) · [Pricing](https://www.taskade.com/pricing) · [llms.txt](https://www.taskade.com/llms.txt)
+## Contribute
 
 - **Contribute:** issues and pull requests are welcome. Start with the [contributing guide](https://github.com/taskade/taskade/blob/main/CONTRIBUTING.md).
 - **Security:** report a problem privately, never in a public issue. Read the [security policy](https://github.com/taskade/.github/blob/main/SECURITY.md).
