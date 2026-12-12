@@ -16,6 +16,10 @@ Taskade EVE builds the app from your prompt. Projects hold the data, agents do t
 
 **[Build an app from a prompt](https://www.taskade.com/create)** · **[Clone a ready-made app in the Taskade App Factory](https://www.taskade.com/apps)**
 
+## AI models and your own keys
+
+TSK-Auto picks a model for each request from frontier models of top AI labs. You can also bring your own key (BYOK): OpenAI, Anthropic and Google on Pro and up, and more providers, such as OpenRouter, Groq, Mistral and DeepSeek, on Business and up. Your key runs your AI agents, Taskade EVE app builds and automation AI steps, and the provider bills the model use. [Add a key](https://www.taskade.com/learn/account/byok) · [Model directory](https://www.taskade.com/models)
+
 ## Connect your AI agent
 
 Paste this into your agent. It reads the skill, adds the hosted Taskade MCP server and asks you to sign in.
@@ -30,7 +34,7 @@ Or add the hosted MCP server to any MCP client and sign in with your Taskade acc
 https://www.taskade.com/mcp
 ```
 
-The hosted MCP server is part of every paid plan. Setup for each client is in the [MCP docs](https://www.taskade.com/docs/mcp).
+The hosted MCP server works on every plan, Free included. Setup for each client is in the [MCP docs](https://www.taskade.com/docs/mcp).
 
 ## Repositories
 
