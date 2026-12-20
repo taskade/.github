@@ -50,6 +50,8 @@ More: two parsers for date-time strings and URIs, [`temporal-parser`](https://gi
 
 [taskade.com](https://www.taskade.com) · [Developer docs](https://www.taskade.com/docs) · [MCP docs](https://www.taskade.com/docs/mcp) · [REST API](https://www.taskade.com/docs/rest) · [Taskade App Factory](https://www.taskade.com/apps) · [Changelog](https://www.taskade.com/changelog) · [Pricing](https://www.taskade.com/pricing) · [llms.txt](https://www.taskade.com/llms.txt)
 
+Documentation: [docs.taskade.com](https://docs.taskade.com) (open source at [taskade/docs](https://github.com/taskade/docs))
+
 ## See Taskade Genesis at work
 
 Apps that remember. Agents that reason. Workflows that keep running.
