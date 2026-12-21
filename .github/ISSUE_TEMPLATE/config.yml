@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Taskade help center
+    url: https://help.taskade.com/en/
+    about: Questions about your Taskade account, your plan or the Taskade app
+  - name: Taskade developer docs
+    url: https://www.taskade.com/docs
+    about: The REST API, webhooks and MCP
+  - name: Security policy
+    url: https://github.com/taskade/.github/blob/main/SECURITY.md
+    about: Do not open a public issue for a security problem. Use a private channel from the policy.

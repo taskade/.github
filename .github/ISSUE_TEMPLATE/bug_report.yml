@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a problem with the code or the content of this repository
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove each token, API key, password and private link before you post.
+
+        For a question about your Taskade account or your plan, use the [contact page](https://www.taskade.com/contact). For a security problem, do not open an issue. Read the [security policy](https://github.com/taskade/.github/blob/main/SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the problem in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: error-text
+    attributes:
+      label: Exact error text
+      description: Copy the full text of the error message or of the log lines. Remove private data first. If there is no error message, leave this field empty.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Write the steps in order, with the commands that you ran.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Write what you expected to occur after the last step.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Client or environment
+      description: For example the operating system, the browser or the AI client with its version, the runtime version, and the version of the package.
+    validations:
+      required: true

@@ -1,0 +1,43 @@
+name: Docs feedback
+description: Report a page, a README or an example that is wrong, not clear or not complete
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for the docs and the examples of this repository. This issue is public. Remove each token, API key and private link before you post.
+
+        The source of [docs.taskade.com](https://docs.taskade.com) is the repository [taskade/docs](https://github.com/taskade/docs). For a problem on that site, open an issue in that repository.
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      description: The URL of the page, or the path of the file in this repository.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: Type of problem
+      options:
+        - Wrong or out of date
+        - Not clear
+        - Missing information
+        - Broken link or broken example
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+      description: Quote the text or the example, and say what is wrong with it.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested change
+      description: Write the text or the example that you expect, if you know it.
+    validations:
+      required: false

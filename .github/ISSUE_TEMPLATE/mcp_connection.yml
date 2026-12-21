@@ -1,0 +1,53 @@
+name: MCP connection problem
+description: An AI client does not connect to the Taskade MCP server, sign-in fails, or a tool returns an error
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Remove each token before you post.** This issue is public. Never paste a personal access token, an OAuth token, an API key or an `Authorization` header. Replace each value with `REDACTED`.
+
+        Read the [hosted MCP guide](https://www.taskade.com/docs/mcp/hosted-mcp) first. Then run `npx @taskade/cli doctor`. It reports why a connection fails.
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      description: For example Claude Code, Grok Build (formerly Cursor), VS Code, Codex or ChatGPT, with the version number.
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: Hosted server or local package
+      options:
+        - Hosted server (https://www.taskade.com/mcp)
+        - Local package (@taskade/mcp-server)
+        - I do not know
+    validations:
+      required: true
+  - type: textarea
+    id: error-text
+    attributes:
+      label: Exact error text
+      description: Copy the full text of the error message. Remove each token first. If the client shows no error message, write "no error message".
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name
+      description: The name of the MCP tool that fails. If the client does not connect, leave this field empty.
+    validations:
+      required: false
+  - type: textarea
+    id: failing-step
+    attributes:
+      label: Step that fails
+      description: Write the steps in order. Then name the step where the problem occurs, for example sign-in, the tool list or a tool call.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
