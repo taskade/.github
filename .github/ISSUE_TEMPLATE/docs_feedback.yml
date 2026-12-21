@@ -7,7 +7,7 @@ body:
       value: |
         Use this form for the docs and the examples of this repository. This issue is public. Remove each token, API key and private link before you post.
 
-        The source of [docs.taskade.com](https://docs.taskade.com) is the repository [taskade/docs](https://github.com/taskade/docs). Report a problem on that site there.
+        The source of [docs.taskade.com](https://docs.taskade.com) is the repository [taskade/docs](https://github.com/taskade/docs). For a problem on that site, open an issue in that repository.
   - type: input
     id: page
     attributes:
