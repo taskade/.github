@@ -36,7 +36,7 @@ https://www.taskade.com/mcp
 | [`skills`](https://github.com/taskade/skills) | Official agent skills for Taskade: build, check and fix Taskade Genesis apps, AI agents and automations from your agent |
 | [`cli`](https://github.com/taskade/cli) | Connects your AI client to the hosted MCP server with `npx @taskade/cli plug`, and says why a connection fails with `doctor` |
 | [`docs`](https://github.com/taskade/docs) | Product guides and API docs. Fixes for typos and gaps are welcome. |
-| [`integrations`](https://github.com/taskade/integrations) | Source of the Taskade apps for Zapier, n8n, Make and Dify, plus LangChain and Mastra toolkits, on the public Taskade API |
+| [`integrations`](https://github.com/taskade/integrations) | Source of the Taskade apps for Zapier, Make and Dify, plus LangChain and Mastra toolkits, on the public Taskade API |
 | [`n8n-nodes-taskade`](https://github.com/taskade/n8n-nodes-taskade) | The official Taskade node for n8n: tasks, projects, AI agent prompts and triggers on Taskade events |
 | [`taskade-action`](https://github.com/taskade/taskade-action) | A GitHub Action that creates, notes and completes Taskade tasks from any workflow |
 | [`app-kit-template`](https://github.com/taskade/app-kit-template) | A template for your own App Kit: projects, AI agents, automations and app UI as JSON files that you import into a workspace |
